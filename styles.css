@@ -1,0 +1,152 @@
+/*--group members : alec david & nicole-->
+22773/2023   & 22789/2023
+TIC TAC TOE GAME*/
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(to bottom right, #3f1267, #790580db);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+}
+
+.game-card {
+    background: rgb(239, 229, 246);
+    border-radius: 16px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    padding: 32px;
+}
+
+h1 {
+    text-align: center;
+    color: #7700c6;
+    font-size: 36px;
+    margin-bottom: 16px;
+    font-weight: 700;
+}
+
+
+.instructions {
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.instructions p {
+    font-size: 14px;
+    color: #240037;
+    font-style: italic;
+}
+
+.status-message {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+/* Status message styling */
+.status-message p {
+    font-size: 20px;
+    color: #374151;
+}
+
+
+.player-turn {
+    font-weight: 700;
+    color: #25d74cf0;
+}
+
+/* Winner message styling */
+.winner {
+    font-size: 24px;
+    font-weight: 600;
+    color: #16a34a;
+}
+
+/* Draw message styling */
+.draw {
+    font-size: 24px;
+    font-weight: 600;
+    color: #6b7280;
+}
+
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+/* Individual cell styling */
+.cell {
+    aspect-ratio: 1;
+    background: #f9fafb;
+    border: 2px solid #cfb6f0;
+    border-radius: 8px;
+    font-size: 48px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+/* Hover effect for empty cells */
+.cell:hover:not(:disabled) {
+    background: #c7eadc;
+    transform: scale(1.05);
+}
+
+
+.cell:active:not(:disabled) {
+    transform: scale(0.95);
+}
+
+
+.cell:disabled {
+    cursor: not-allowed;
+}
+
+/* Player X color */
+.cell.x {
+    color: #8a0ec7;
+}
+
+/* Player O color*/
+.cell.o {
+    color: #ff3edc;
+}
+
+/* Restart button styling */
+.reset-button {
+    width: 100%;
+    background: #d607de;
+    color: rgb(253, 253, 253);
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background 0.2s;
+}
+
+/* Restart button hover color */
+.reset-button:hover {
+    background: #37de7ae1;
+}

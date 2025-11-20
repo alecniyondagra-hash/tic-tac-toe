@@ -1,0 +1,53 @@
+<!--group members : alec david & nicole-->
+<!--22773/2023   & 22789/2023 -->
+<!--TIC TAC TOE GAME-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <div class="container">
+        <div class="game-card">
+            
+            <h1>Tic-Tac-Toe</h1>
+            
+            <!-- Instructions for the players -->
+            <div class="instructions">
+                <p>Player X starts first. Click any cell to start playing </p>
+            </div>
+            <!-- display which turn for the players -->
+        
+            <div class="status-message">
+                <p id="status">Current Turn: <span class="player-turn">X</span></p>
+            </div>
+
+            <!-- 3x3 game grid -->
+            <div class="board" id="board">
+                <button class="cell" data-index="0"></button>
+                <button class="cell" data-index="1"></button>
+                <button class="cell" data-index="2"></button>
+                <button class="cell" data-index="3"></button>
+                <button class="cell" data-index="4"></button>
+                <button class="cell" data-index="5"></button>
+                <button class="cell" data-index="6"></button>
+                <button class="cell" data-index="7"></button>
+                <button class="cell" data-index="8"></button>
+            </div>
+
+            <!-- Restart button that reset the game  -->
+            <button class="reset-button" id="resetBtn">
+                Restart Game
+            </button>
+        </div>
+    </div>
+
+    <!-- Link to JavaScript file -->
+    <script src="app.js"></script>
+</body>
+</html>
